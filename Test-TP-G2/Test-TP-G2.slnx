@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Client/Client.csproj" />
+  <Project Path="Diffusion/Diffusion.csproj" />
+  <Project Path="Ecrivain/Ecrivain.csproj" />
+  <Project Path="Interfaces/Interfaces.csproj" />
+  <Project Path="Inventaire/Inventaire.csproj" />
+  <Project Path="Livre/Livre.csproj" />
+  <Project Path="Serveur/Serveur.csproj" />
+</Solution>
