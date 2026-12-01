@@ -1,1 +1,9 @@
-<Solution />
+<Solution>
+  <Project Path="Adherent/Adherent.csproj" Id="265f3956-19d5-41f8-a6b0-894e9e8dfe05" />
+  <Project Path="Affiche/Affiche.csproj" Id="f3ba8bb9-23c2-4ce8-8a19-9ba0440bbd6c" />
+  <Project Path="Assurance/Assurance.csproj" Id="7dd8484b-acf3-4bf8-b768-61a31f4bc446" />
+  <Project Path="Client/Client.csproj" Id="91c96e2b-c08b-4c70-9359-4d2c25de1f05" />
+  <Project Path="Interfaces/Interfaces.csproj" Id="7ab5a423-4eae-4629-99f5-c1cf0a446edc" />
+  <Project Path="Serveur/Serveur.csproj" Id="4db82d73-2b70-44a1-a6ea-4388a0b2962d" />
+  <Project Path="Sociale/Sociale.csproj" Id="a9e5a6da-380b-4156-b746-8238a91940e9" />
+</Solution>
