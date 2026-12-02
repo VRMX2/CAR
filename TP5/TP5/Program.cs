@@ -10,6 +10,7 @@ namespace TP5
             lx.CreerDocument();
             lx.AfficherIntitulesPresentiel();
             lx.CompterFormationsDistanciel();
+            lx.MontantFormationsDeveloppement();
 
             Console.ReadKey();
         }

@@ -89,5 +89,17 @@ namespace TP5
 
             Console.WriteLine("\nNombre de formations à distance : " + nombre);
         }
+
+        /*_____________________________________________________________________________*/
+        // 3. Calculer le montant total des formations du domaine Développement
+        public void MontantFormationsDeveloppement()
+        {
+            double montant =
+                doc.Descendants("Formation")
+                   .Where(f => f.Element("Domaine").Value == "Développement")
+                   .Sum(f => (double)f.Element("Prix"));
+
+            Console.WriteLine("\nMontant total des formations de Développement : " + montant + " DA");
+        }
     }
 }
