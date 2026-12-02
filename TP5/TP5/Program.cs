@@ -11,6 +11,7 @@ namespace TP5
             lx.AfficherIntitulesPresentiel();
             lx.CompterFormationsDistanciel();
             lx.MontantFormationsDeveloppement();
+            lx.AfficherFormationDureeMax();
 
             Console.ReadKey();
         }

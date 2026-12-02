@@ -101,5 +101,25 @@ namespace TP5
 
             Console.WriteLine("\nMontant total des formations de Développement : " + montant + " DA");
         }
+
+        /*_____________________________________________________________________________*/
+        // 4. Afficher la formation de durée maximale
+        public void AfficherFormationDureeMax()
+        {
+            double dureeMax = doc.Descendants("Formation")
+                                 .Max(f => (double)f.Element("Duree"));
+
+            var formations =
+                from f in doc.Descendants("Formation")
+                where (double)f.Element("Duree") == dureeMax
+                select f;
+
+            Console.WriteLine("\nFormation de durée maximale :");
+            foreach (var f in formations)
+            {
+                Console.WriteLine(f.Element("Intitule").Value + " : " +
+                                  f.Element("Duree").Value + " heures");
+            }
+        }
     }
 }
